@@ -13,7 +13,7 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 // Clients actifs connus. Étendre via l'env ALLOWED_ARTISAN_EMAILS (emails séparés
 // par des virgules) sans redéployer le code à chaque nouveau client.
 const ARTISANS = {
-  'asdebatiment33@outlook.fr': 'AS de Bâtiment',
+  'asdebatiment33@gmail.com': 'AS de Bâtiment',
   'technibois.agencement@gmail.com': 'Technibois',
   'lespaysagesdemandin@gmail.com': 'Les Paysages de Mandin',
   'contact@craiestudioarchi.fr': 'Craie Studio',
@@ -22,16 +22,17 @@ const ARTISANS = {
 };
 
 // Copie des demandes vers une adresse d'équipe, par artisan (ajoutée le 30/10/2026).
+// AS de Bâtiment : adresse principale passée d'Outlook à Gmail le 17/11/2026 (demande d'Alban).
 // Le destinataire principal reste l'artisan : il garde le premier contact avec le
 // prospect. L'équipe reçoit la même demande en copie, au même moment.
 const ARTISAN_CC = {
-  'asdebatiment33@outlook.fr': ['conduc.asdebatiment33@gmail.com'],
+  'asdebatiment33@gmail.com': ['conduc.asdebatiment33@gmail.com'],
 };
 
 // Mail de confirmation personnalisé, par artisan. Les champs absents reprennent
 // le mail générique. Délais AS de Bâtiment confirmés par écrit (Jules, 30/10/2026) : rappel 24 h ouvrées, devis 48 h après visite.
 const ARTISAN_CONFIRMATION = {
-  'asdebatiment33@outlook.fr': {
+  'asdebatiment33@gmail.com': {
     couleur: '#1e6738',
     titre: 'Votre demande est bien arrivée',
     sujet: 'Votre demande est bien arrivée chez AS de Bâtiment',
