@@ -70,4 +70,14 @@ module.exports = async (req, res) => {
         `Date     : ${new Date().toISOString()}`,
         `Page     : ${page}`,
         '',
-        'Clic sur le num
+        'Clic sur le numéro de téléphone du site (ouvre l\'appel sur mobile).',
+        'Un clic n\'est pas forcément un appel abouti.',
+        'Journal automatique. Aucune donnee du visiteur n\'est conservee ici.',
+      ].join('\n'),
+    });
+    if (r?.error) console.error('Appel ledger error:', JSON.stringify(r.error));
+  } catch (e) {
+    console.error('Appel ledger exception:', e);
+  }
+  return res.status(204).end();
+};
