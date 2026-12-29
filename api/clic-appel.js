@@ -16,6 +16,14 @@ const SITES = {
   'https://www.technibois-agencement.fr': 'Technibois',
   'https://lespaysagesdemandin.fr': 'Les Paysages de Mandin',
   'https://www.lespaysagesdemandin.fr': 'Les Paysages de Mandin',
+  'https://maisonlaserbardy.fr': 'Maison Laser Bardy',
+  'https://www.maisonlaserbardy.fr': 'Maison Laser Bardy',
+  'https://gites-des-prelats.fr': 'Gîtes des Prélats',
+  'https://www.gites-des-prelats.fr': 'Gîtes des Prélats',
+  'https://gites-des-maff.fr': 'Gîtes des Maff',
+  'https://www.gites-des-maff.fr': 'Gîtes des Maff',
+  'https://luca-crtt.com': 'CRTT',
+  'https://www.luca-crtt.com': 'CRTT',
 };
 
 // Anti-rafale : 3 clics par adresse IP et par heure au plus (instance chaude).
@@ -62,14 +70,4 @@ module.exports = async (req, res) => {
         `Date     : ${new Date().toISOString()}`,
         `Page     : ${page}`,
         '',
-        'Clic sur le numéro de téléphone du site (ouvre l\'appel sur mobile).',
-        'Un clic n\'est pas forcément un appel abouti.',
-        'Journal automatique. Aucune donnee du visiteur n\'est conservee ici.',
-      ].join('\n'),
-    });
-    if (r?.error) console.error('Appel ledger error:', JSON.stringify(r.error));
-  } catch (e) {
-    console.error('Appel ledger exception:', e);
-  }
-  return res.status(204).end();
-};
+        'Clic sur le num
