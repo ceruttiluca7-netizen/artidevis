@@ -12,6 +12,10 @@ const LEDGER_TO = process.env.LEDGER_EMAIL || 'cerutti.luca7+leads@gmail.com';
 const SITES = {
   'https://asdebatiment.fr': 'AS de Bâtiment',
   'https://www.asdebatiment.fr': 'AS de Bâtiment',
+  'https://technibois-agencement.fr': 'Technibois',
+  'https://www.technibois-agencement.fr': 'Technibois',
+  'https://lespaysagesdemandin.fr': 'Les Paysages de Mandin',
+  'https://www.lespaysagesdemandin.fr': 'Les Paysages de Mandin',
 };
 
 // Anti-rafale : 3 clics par adresse IP et par heure au plus (instance chaude).
